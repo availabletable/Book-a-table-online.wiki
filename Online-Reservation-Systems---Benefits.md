@@ -1,4 +1,4 @@
-An online table reservation is a system where bookings made beforehand to have a table reserved at a restaurant. Mainly at elite venues, it is not possible to make a reservation on the same day.
+An online table reservation is a system where bookings are made beforehand to have a table reserved at a restaurant. Mainly at elite venues, it is not possible to make a reservation on the same day.
 
 Table reservations help restaurants to ballpark figure of demand in a more accurate way, and therefore, help in managing costs more efficiently. 
 
