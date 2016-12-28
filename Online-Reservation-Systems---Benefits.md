@@ -20,7 +20,7 @@ You can always add more activities, or expand your timings to grow your company,
 
 You can easily generate extra revenue for your business, by adding up other perks to your regulars,Currently, as a corollary of the massive use of the Internet and smartphones, professionals have seen the opportunity and added online reservation systems in their business, and already many restaurants have replaced the traditional format with these new systems.
 
-With the help of this online reservation system, customers are able to [book a table](https://www.availabletable.eu/) online their reservation at any time and from any place they choose. 
+With the help of this online reservation system, customers are able to [book a table](https://availabletable.eu/) online their reservation at any time and from any place they choose. 
 
 In general, customers will have an enhanced experience when making an online reservation, because it is a speedy process, 24/7 availability of services are present, and the system will provide all the necessary information in order to make the desired reservation.
 
